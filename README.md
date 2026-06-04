@@ -1,16 +1,65 @@
-## Hi there 👋
+# Hi, I'm Herika Rajput 👋
 
-<!--
-**herikarajput3/herikarajput3** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Developer focused on building full-stack web applications using React, Node.js, Express, and MongoDB.
 
-Here are some ideas to get you started:
+I enjoy learning software engineering through real projects and sharing technical lessons from the development process.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Learning
+
+* System Design
+* Data Structures & Algorithms
+* Backend Architecture
+* Scalable Application Development
+
+## Tech Stack
+
+Frontend:
+
+* React.js
+* JavaScript
+* Tailwind CSS
+* Bootstrap
+
+Backend:
+
+* Node.js
+* Express.js
+* MongoDB
+* REST APIs
+* JWT Authentication
+
+Tools:
+
+* Git
+* GitHub
+* Postman
+* Firebase
+
+## Featured Projects
+
+### Job Application Tracker
+
+A full-stack application for managing and tracking job applications.
+
+Highlights:
+
+* JWT Authentication
+* Protected Routes
+* Dashboard Analytics
+* Search & Filtering
+* Pagination
+* MongoDB Aggregation
+* Rate Limiting
+* Jest Testing
+
+### CareerHub
+
+Modern job portal application built using React and Tailwind CSS.
+
+## Connect With Me
+
+LinkedIn:
+[www.linkedin.com/in/herika-rajput](http://www.linkedin.com/in/herika-rajput)
+
+GitHub:
+github.com/herikarajput3
